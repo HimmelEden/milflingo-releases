@@ -2,12 +2,12 @@
 
 # Milflingo
 
-**Alternatif Duolingo gratis dan bisa offline untuk Android.**<br>
+**Aplikasi kloningan Duolingo yang gratis, bisa offline, dan bertema MILF untuk Android.**<br>
 Tanpa langganan, tanpa batas nyawa paywall, semua audio 10 bahasa jalan langsung di HP.
 
-[![Unduh APK v2.5.0](https://img.shields.io/badge/Unduh_APK-v2.5.0-58CC02?style=for-the-badge&logo=android&logoColor=white)](https://github.com/HimmelEden/milflingo-releases/releases/download/v2.5.0/milflingo-v2.5.0.apk)
+[![Unduh APK v2.6.0](https://img.shields.io/badge/Unduh_APK-v2.6.0-58CC02?style=for-the-badge&logo=android&logoColor=white)](https://github.com/HimmelEden/milflingo-releases/releases/download/v2.6.0/milflingo-v2.6.0.apk)
 [![Saweria](https://img.shields.io/badge/Dukung_di_Saweria-FAAD14?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://saweria.co/milflingo)
-[![Halaman Web](https://img.shields.io/badge/Halaman_Update-milflingo--2.web.app-1CB0F6?style=for-the-badge)](https://milflingo-2.web.app/)
+[![Web](https://img.shields.io/badge/Web-milflingo--2.web.app-1CB0F6?style=for-the-badge)](https://milflingo-2.web.app/)
 
 Bahasa Indonesia | [English](README.en.md)
 
@@ -15,15 +15,14 @@ Bahasa Indonesia | [English](README.en.md)
 
 ## Tampilan
 
-| Beranda & Jalur Belajar | Cerita 3 Karakter | Papan Peringkat |
+| Beranda & Jalur Belajar | Cerita | Papan Peringkat |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/home.png" width="220" alt="Beranda Milflingo"> | <img src="docs/screenshots/story.png" width="220" alt="Cerita Milflingo dengan Hsin, Anais, dan Eden"> | <img src="docs/screenshots/leaderboard.png" width="220" alt="Papan peringkat Milflingo"> |
+| <img src="docs/screenshots/home.png" width="220" alt="Beranda Milflingo"> | <img src="docs/screenshots/story.png" width="220" alt="Cerita Milflingo"> | <img src="docs/screenshots/leaderboard.png" width="220" alt="Papan peringkat Milflingo"> |
 
 ## Pasang
 
-1. Unduh **`milflingo-v2.5.0.apk`** dari [Releases terbaru](https://github.com/HimmelEden/milflingo-releases/releases/latest).
+1. Unduh **`milflingo-v2.6.0.apk`** dari [Releases terbaru](https://github.com/HimmelEden/milflingo-releases/releases/latest).
 2. Buka file APK dan izinkan **Instal dari sumber tidak dikenal** jika diminta.
-3. Update versi baru cukup timpa install tanpa menghapus progres.
 
 ## Tanya Jawab
 
